@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seguranca-ti.limavirtual.com.br/
